@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">السرعة</string>
+    <string name="sc_short">تنزيل المنسوخ</string>
+    <string name="sc_long">تنزيل الرابط المنسوخ — السرعة</string>
+    <string name="tile_label">تنزيل الرابط</string>
+    <string name="n_cancel">إلغاء</string>
+    <string name="n_pause">إيقاف مؤقت</string>
+    <string name="n_resume">استئناف</string>
+    <string name="n_open">فتح السرعة</string>
+    <string name="n_play">تشغيل</string>
+    <string name="instant_share_target">السرعة: تنزيل فوري</string>
+    <string name="instant_missing_link">لم أجد رابطًا صالحًا في المشاركة</string>
+    <string name="instant_already_queued">الروابط موجودة بالفعل في قائمة التنزيلات</string>
+    <string name="instant_queue_failed">تعذّرت إضافة الروابط إلى قائمة التنزيلات</string>
+    <string name="instant_some_failed">وتعذّرت إضافة بعض الروابط</string>
+    <plurals name="instant_queued">
+        <item quantity="one">أُضيف رابط إلى قائمة التنزيلات</item>
+        <item quantity="other">أُضيف %d إلى قائمة التنزيلات</item>
+    </plurals>
+</resources>
